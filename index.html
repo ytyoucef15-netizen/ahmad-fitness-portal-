@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmad Fitness Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">FITNESS<span>PRO</span></div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#calories">Nutrition</a></li>
+            <li><a href="#workouts">Workouts</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <div class="hero">
+            <h1 id="quote">"STRENGTH DOES NOT COME FROM PHYSICAL CAPACITY. IT COMES FROM AN INDOMITABLE WILL."</h1>
+            <p>Custom Training Portal for Ahmad</p>
+        </div>
+    </header>
+
+    <section id="calories">
+        <h2>Daily Calorie Tracker</h2>
+        <div class="calc-container">
+            <input type="number" id="meal-cal" placeholder="Enter Meal Calories (kcal)">
+            <button onclick="addCalories()">Add Meal</button>
+            <div class="total">Total Today: <span id="total-val">0</span> kcal</div>
+        </div>
+    </section>
+
+    <section id="workouts">
+        <h2>Training Systems</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Push / Pull / Legs</h3>
+                <p>The ultimate frequency split for muscle growth.</p>
+                <button class="btn-video">Watch Tutorials</button>
+            </div>
+            <div class="card">
+                <h3>Arnold Split</h3>
+                <p>High volume focus on opposing muscle groups.</p>
+                <button class="btn-video">Watch Tutorials</button>
+            </div>
+            <div class="card">
+                <h3>Upper / Lower</h3>
+                <p>Perfect for strength and recovery balance.</p>
+                <button class="btn-video">Watch Tutorials</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
